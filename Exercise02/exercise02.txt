@@ -1,1 +1,8 @@
 
+program output: 
+Hello World, I am running on host ip-172-31-8-58 with 2 logical cpus
+
+
+Answer:
+Number of logical cores = 2
+
